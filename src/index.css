@@ -1,0 +1,23 @@
+@import "tailwindcss";
+body{background:#08070b;color:#f4e9e2;font-family:Inter,sans-serif;font-weight:300;overflow-x:hidden}
+.serif,h1,h2,h3,.title{font-family:'Cormorant Garamond',serif}
+h1,.title{font-size:clamp(2.8rem,13vw,5rem);line-height:1.05;color:#f4e9e2;text-shadow:0 0 30px #b77c8b66}
+h2{font-size:2.2rem;color:#d6b77c}h3{font-size:1.5rem}
+button{cursor:pointer}button:focus-visible{outline:2px solid #d6b77c;outline-offset:4px}
+.glow{background:radial-gradient(ellipse at 50% 35%,#541c3299,#35101f55 35%,transparent 70%)}
+.gold{border:1px solid #d6b77c;padding:.9rem 2rem;border-radius:99px;letter-spacing:.12em;color:#d6b77c;box-shadow:0 0 24px #d6b77c33}
+.music{position:fixed;right:1rem;bottom:1rem;z-index:20;padding:.9rem;border-radius:50%;background:#35101f;border:1px solid #d6b77c}
+.envelope{aspect-ratio:8/5;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;border:1px solid #d6b77c88;background:linear-gradient(150deg,transparent 49.5%,#d6b77c44 50%,transparent 50.5%),linear-gradient(210deg,transparent 49.5%,#d6b77c44 50%,#35101f 50.5%),#35101f}
+.seal{background:#08070b;color:#d6b77c;border-radius:50%;padding:1rem}
+.paper{background:#f4e9e2;color:#35101f;font-family:'Dancing Script',cursive;font-size:1.3rem;line-height:1.7;text-align:left;padding:2rem 1.5rem;box-shadow:0 0 50px #d6b77c44;transform-origin:bottom}
+.timeline{border-left:1px solid #d6b77c;text-align:left;margin-left:1rem}
+.timeline li{position:relative;padding:2rem 0 2rem 2.5rem}
+.timeline span{position:absolute;left:-1rem;width:2rem;text-align:center;background:#08070b;color:#d6b77c;font-size:1.5rem}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.sky i{position:absolute}
+.petal{top:-20px;width:11px;height:15px;background:#8d1f41;border-radius:80% 0;opacity:.6;animation:fall linear infinite}
+.star{width:3px;height:3px;border-radius:50%;background:#d6b77c;animation:twinkle ease-in-out infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+@keyframes twinkle{50%{opacity:.1}}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:30;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){.sky i{animation:none}}
